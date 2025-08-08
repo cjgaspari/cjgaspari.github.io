@@ -5,34 +5,11 @@
 	src: local(".SFNSText-Light"), local(".HelveticaNeueDeskInterface-Light"), local(".LucidaGrandeUI"), local("Ubuntu Light"), local("Segoe UI Light"), local("Roboto-Light"), local("DroidSans"), local("Tahoma");
 }
 
-body {		
-	background-color: black;
-	background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
-	background-size: 400% 400%;
-	animation: gradient 15s ease infinite;
-	font-family: "system-ui";
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	height: 100vh;
-	
-	margin: 0;
-	padding: 0 10px; /* Add padding to the left and right */
-}
-
 .container {
 	width: min-content;
 	position: relative;
-	background-color: white;
-	box-shadow: 0 2.8px 2.2px rgba(0, 0, 0, 0.034),
-				0 6.7px 5.3px rgba(0, 0, 0, 0.048),
-				0 12.5px 10px rgba(0, 0, 0, 0.06),
-				0 22.3px 17.9px rgba(0, 0, 0, 0.072),
-				0 41.8px 33.4px rgba(0, 0, 0, 0.086),
-				0 100px 80px rgba(0, 0, 0, 0.12);
-	border-radius: 25px;	
 	animation: slide-in-blurred-bottom 0.6s cubic-bezier(0.230, 1.000, 0.320, 1.000) both;
-	margin: 0 10px; /* Add margin to the left and right */
+	margin: 0 10px;
 }
 
 .text {
@@ -103,13 +80,16 @@ body {
 
 @media (prefers-color-scheme: light) {
 	.container {
-		background: linear-gradient(15deg, #f5f5f5, #dddddd);
+		/* background: linear-gradient(15deg, #f5f5f5, #dddddd); */
+	}
+	.text {
+		color: white; /* Set text color to white in dark mode */
 	}
 
 	.button-row {
 		--button-bg-color: #e0e0e0;
 		--button-text-color: #333333;
-		--button-hover-color: #c0c0c0;
+		/* --button-hover-color: #c0c0c0; */
 	}
 
 	.button-row .circle-button svg path {
@@ -125,14 +105,10 @@ body {
 		color: white; /* Set text color to white in dark mode */
 	}
 
-	.container {
-		background: linear-gradient(15deg, #111111, #333333);
-	}
 
 	.button-row {
 		--button-bg-color: #333333;
-		--button-text-color: #e0e0e0;
-		--button-hover-color: #c0c0c0;
+		--button-text-color: #e0e0e0;		
 	}
 
 	.button-row .circle-button svg path {
