@@ -5,11 +5,20 @@
 	src: local(".SFNSText-Light"), local(".HelveticaNeueDeskInterface-Light"), local(".LucidaGrandeUI"), local("Ubuntu Light"), local("Segoe UI Light"), local("Roboto-Light"), local("DroidSans"), local("Tahoma");
 }
 
-body {		
-	background-color: black;
-	background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+html {
+	/* Root background, fixed to the viewport, so macOS Safari paints this
+	   gradient into the blurred toolbar inset on the first frame. A scrolling
+	   background only enters that inset while rubber-banding, and the root
+	   color is transparent, so the bar stays the dark canvas until then.
+	   The same keyframes keep the inset in sync as the gradient shifts. */
+	background-image: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
 	background-size: 400% 400%;
+	background-attachment: fixed;
 	animation: gradient 15s ease infinite;
+}
+
+body {		
+	background: none;
 	font-family: "system-ui";
 	display: flex;
 	justify-content: center;
