@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "7fb94397-eecb-46e6-8f2b-fdfb015425e3",
+  "revision": 1,
+  "title": "NJ Disney Popup",
+  "updatedAt": "2026-12-14T19:48:39Z",
+  "cover": "media/photo-02.jpg",
+  "stories": [
+    {
+      "id": "photo-02",
+      "type": "image",
+      "source": "media/photo-02.jpg",
+      "durationMs": 5000
+    },
+    {
+      "id": "garden-state-plaza",
+      "type": "map",
+      "title": "Westfield Garden State Plaza · Paramus, NJ",
+      "latitude": 40.91761,
+      "longitude": -74.07614,
+      "durationMs": 5000
+    },
+    {
+      "id": "photo-01",
+      "type": "image",
+      "source": "media/photo-01.jpg",
+      "durationMs": 5000
+    },
+    {
+      "id": "photo-03",
+      "type": "image",
+      "source": "media/photo-03.jpg",
+      "durationMs": 5000
+    },
+    {
+      "id": "photo-04",
+      "type": "image",
+      "source": "media/photo-04.jpg",
+      "durationMs": 5000
+    },
+    {
+      "id": "photo-05",
+      "type": "image",
+      "source": "media/photo-05.jpg",
+      "durationMs": 5000
+    },
+    {
+      "id": "photo-06",
+      "type": "image",
+      "source": "media/photo-06.jpg",
+      "durationMs": 5000
+    },
+    {
+      "id": "walt-disney",
+      "type": "text",
+      "text": "“I only hope that we never lose sight of one thing—that it was all started by a mouse.”\n\n— Walt Disney",
+      "durationMs": 8000
+    }
+  ]
+}
